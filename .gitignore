@@ -1,0 +1,5 @@
+# node dependecis
+node_modules/
+package-lock.json
+# vaeriables de entorno ignoradas
+.env
